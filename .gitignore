@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+compiler
+lex.yy.c
+parser.tab.c
+parser.tab.h
+*.o
+*.output
+
+# Editor / OS temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
